@@ -1,0 +1,35 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local secrets
+.env
+.env.*
+
+# Large local datasets
+data/raw/
+data/processed/
+data/labels/
+data/samples/
+data/references/
+
+# Local model artifacts
+models/
+*.joblib
+*.pkl
+*.ubj
+
+# Large geospatial outputs
+*.tif
+*.tiff
+*.parquet
+
+# Keep public notebook source and small reports
+!*.ipynb
+!reports/*.json
+!reports/*.csv
